@@ -1,0 +1,35 @@
+AI Dev Tools Zoomcamp — Homework 1 (01-overview)
+
+Answers:
+
+Q1: Install Django — Command used
+uv venv
+.\.venv\Scripts\Activate.ps1
+uv pip install django
+
+Alternative (pip):
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install django
+
+Q2: Include app in project — File
+settings.py (add the app to INSTALLED_APPS)
+
+Q3: After creating models — Next step
+Run migrations
+
+Q4: Implement TODO logic — File
+views.py
+
+Q5: Register templates directory — Setting
+TEMPLATES['DIRS'] in the project's settings.py
+
+Q6: Run tests — Command
+python manage.py test
+
+Run app:
+python manage.py runserver
+
+Notes:
+- App features: create/edit/delete TODOs, due dates, mark resolved.
+- Recommended tool: uv for faster, reproducible Python package management.
